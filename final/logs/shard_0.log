@@ -1,0 +1,191 @@
+/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/blender/scene.py:42: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True
+/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/blender/scene.py:68: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True; b = m.node_tree.nodes["Principled BSDF"]
+/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/blender/scene.py:320: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new("card_" + name); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear()
+/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/blender/scene.py:451: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = bpy.data.worlds.new("W"); w.use_nodes = True; scene.world = w
+00:03.271  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:35.489  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0001.png'
+RENDERED frame 1 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0001.png
+01:07.467  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0002.png'
+RENDERED frame 2 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0002.png
+01:38.937  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0003.png'
+RENDERED frame 3 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0003.png
+02:10.288  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0004.png'
+RENDERED frame 4 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0004.png
+02:41.156  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0005.png'
+RENDERED frame 5 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0005.png
+03:11.947  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0006.png'
+RENDERED frame 6 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0006.png
+03:42.332  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0007.png'
+RENDERED frame 7 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0007.png
+04:12.604  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0008.png'
+RENDERED frame 8 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0008.png
+04:42.870  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0009.png'
+RENDERED frame 9 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0009.png
+05:13.288  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0010.png'
+RENDERED frame 10 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0010.png
+05:43.942  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0011.png'
+RENDERED frame 11 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0011.png
+06:15.033  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0012.png'
+RENDERED frame 12 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0012.png
+06:46.171  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0013.png'
+RENDERED frame 13 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0013.png
+07:17.886  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0014.png'
+RENDERED frame 14 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0014.png
+07:50.838  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0015.png'
+RENDERED frame 15 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0015.png
+08:23.147  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0016.png'
+RENDERED frame 16 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0016.png
+08:55.445  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0017.png'
+RENDERED frame 17 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0017.png
+09:28.458  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0018.png'
+RENDERED frame 18 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0018.png
+10:00.370  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0019.png'
+RENDERED frame 19 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0019.png
+10:32.358  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0020.png'
+RENDERED frame 20 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0020.png
+11:04.148  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0021.png'
+RENDERED frame 21 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0021.png
+11:35.856  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0022.png'
+RENDERED frame 22 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0022.png
+12:06.945  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0023.png'
+RENDERED frame 23 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0023.png
+12:38.291  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0024.png'
+RENDERED frame 24 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0024.png
+13:09.763  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0025.png'
+RENDERED frame 25 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0025.png
+13:40.975  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0026.png'
+RENDERED frame 26 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0026.png
+14:12.603  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0027.png'
+RENDERED frame 27 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0027.png
+14:44.551  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0028.png'
+RENDERED frame 28 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0028.png
+15:16.101  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0029.png'
+RENDERED frame 29 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0029.png
+15:47.439  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0030.png'
+RENDERED frame 30 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0030.png
+16:19.082  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0031.png'
+RENDERED frame 31 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0031.png
+16:51.776  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0032.png'
+RENDERED frame 32 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0032.png
+17:24.651  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0033.png'
+RENDERED frame 33 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0033.png
+17:57.945  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0034.png'
+RENDERED frame 34 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0034.png
+18:29.625  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0035.png'
+RENDERED frame 35 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0035.png
+19:01.202  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0036.png'
+RENDERED frame 36 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0036.png
+19:35.256  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0037.png'
+RENDERED frame 37 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0037.png
+20:09.154  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0038.png'
+RENDERED frame 38 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0038.png
+20:41.886  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0039.png'
+RENDERED frame 39 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0039.png
+21:13.794  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0040.png'
+RENDERED frame 40 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0040.png
+21:45.824  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0041.png'
+RENDERED frame 41 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0041.png
+22:17.623  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0042.png'
+RENDERED frame 42 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0042.png
+22:49.485  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0043.png'
+RENDERED frame 43 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0043.png
+23:21.261  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0044.png'
+RENDERED frame 44 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0044.png
+23:53.688  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0045.png'
+RENDERED frame 45 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0045.png
+24:27.243  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0046.png'
+RENDERED frame 46 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0046.png
+25:01.373  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0047.png'
+RENDERED frame 47 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0047.png
+25:35.425  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0048.png'
+RENDERED frame 48 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0048.png
+26:08.357  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0049.png'
+RENDERED frame 49 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0049.png
+26:40.500  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0050.png'
+RENDERED frame 50 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0050.png
+27:12.874  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0051.png'
+RENDERED frame 51 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0051.png
+27:45.221  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0052.png'
+RENDERED frame 52 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0052.png
+28:16.884  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0053.png'
+RENDERED frame 53 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0053.png
+28:48.528  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0054.png'
+RENDERED frame 54 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0054.png
+29:20.224  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0055.png'
+RENDERED frame 55 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0055.png
+29:51.870  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0056.png'
+RENDERED frame 56 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0056.png
+30:23.337  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0057.png'
+RENDERED frame 57 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0057.png
+30:54.825  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0058.png'
+RENDERED frame 58 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0058.png
+31:26.204  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0059.png'
+RENDERED frame 59 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0059.png
+31:57.592  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0060.png'
+RENDERED frame 60 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0060.png
+32:29.030  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0061.png'
+RENDERED frame 61 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0061.png
+33:00.404  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0062.png'
+RENDERED frame 62 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0062.png
+33:31.673  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0063.png'
+RENDERED frame 63 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0063.png
+34:02.961  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0064.png'
+RENDERED frame 64 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0064.png
+34:34.231  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0065.png'
+RENDERED frame 65 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0065.png
+35:05.471  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0066.png'
+RENDERED frame 66 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0066.png
+35:36.801  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0067.png'
+RENDERED frame 67 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0067.png
+36:08.261  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0068.png'
+RENDERED frame 68 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0068.png
+36:39.958  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0069.png'
+RENDERED frame 69 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0069.png
+37:11.208  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0070.png'
+RENDERED frame 70 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0070.png
+37:43.009  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0071.png'
+RENDERED frame 71 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0071.png
+38:14.593  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0072.png'
+RENDERED frame 72 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0072.png
+38:47.959  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0073.png'
+RENDERED frame 73 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0073.png
+39:22.299  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0074.png'
+RENDERED frame 74 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0074.png
+39:57.176  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0075.png'
+RENDERED frame 75 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0075.png
+40:31.432  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0076.png'
+RENDERED frame 76 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0076.png
+41:05.925  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0077.png'
+RENDERED frame 77 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0077.png
+41:40.752  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0078.png'
+RENDERED frame 78 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0078.png
+42:15.398  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0079.png'
+RENDERED frame 79 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0079.png
+42:50.012  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0080.png'
+RENDERED frame 80 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0080.png
+43:24.562  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0081.png'
+RENDERED frame 81 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0081.png
+43:58.841  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0082.png'
+RENDERED frame 82 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0082.png
+44:32.466  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0083.png'
+RENDERED frame 83 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0083.png
+45:06.119  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0084.png'
+RENDERED frame 84 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0084.png
+45:39.210  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0085.png'
+RENDERED frame 85 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0085.png
+46:14.304  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0086.png'
+RENDERED frame 86 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0086.png
+46:49.872  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0087.png'
+RENDERED frame 87 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0087.png
+47:25.672  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0088.png'
+RENDERED frame 88 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0088.png
+48:01.385  render           | Saved: '/home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0089.png'
+RENDERED frame 89 shot 01 stage 1 -> /home/runner/work/cartoon-shorts-kit/cartoon-shorts-kit/railroad-bridge-ticklers/frames/f0089.png
+SHARD_DONE 1-89 rendered=89
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit

@@ -1,0 +1,12 @@
+music bed: OK
+sfx loco_chuff    t= 0.20 len=4.0 -37 LUFS  (S1 locomotive rolls toward the gantry)
+sfx crowd_laugh   t= 4.35 len=2.6 -36 LUFS  (S2 passengers laugh on the platform)
+sfx train_clank   t= 8.10 len=2.4 -38 LUFS  (S3 boxcars along the track)
+sfx brake_wheel   t=11.90 MISSING  (S3 brakeman cranks the brake wheel)
+sfx fire_crackle  t=16.20 len=3.0 -38 LUFS  (S4 coal smoke at the tunnel mouth)
+sfx steam_hiss    t=23.00 len=2.8 -38 LUFS  (S5 steam around the lanterns)
+sfx hammer_wood   t=29.40 len=1.6 -36 LUFS  (S6 gantry bars go up)
+sfx rope_rustle   t=37.20 MISSING  (S7 weighted cords)
+sfx wood_creak    t=41.20 len=2.6 -38 LUFS  (S8 swinging ticklers)
+sfx face_slap     t=46.95 len=0.6 -30 LUFS  (S9 the SLAP (impact))
+sfx train_bridge  t=49.10 MISSING  (S9b roaring steel overhead)

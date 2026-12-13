@@ -1,0 +1,86 @@
+{
+ "sfx/loco_chuff": {
+  "title": "File:Parovoz sound.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Parovoz_sound.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "lic": "Public domain",
+  "dur": 3.4106122448979592,
+  "author": "Alex Alex Lep",
+  "page": "https://commons.wikimedia.org/wiki/File:Parovoz_sound.ogg",
+  "query": "steam train sound"
+ },
+ "sfx/crowd_laugh": {
+  "title": "File:72842 lonemonk approx-800-laugh-1.wav",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/72842_lonemonk_approx-800-laugh-1.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "lic": "CC BY 3.0",
+  "dur": 2.449705215419501,
+  "author": "lonemonk on freesound.org",
+  "page": "https://commons.wikimedia.org/wiki/File:72842_lonemonk_approx-800-laugh-1.wav",
+  "query": "crowd laughing"
+ },
+ "sfx/train_clank": {
+  "title": "File:WWS SignallingWhistle.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/WWS_SignallingWhistle.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "lic": "CC BY 4.0",
+  "dur": 10.80888888888889,
+  "author": "Work With Sounds / Konrad Gutkowski",
+  "page": "https://commons.wikimedia.org/wiki/File:WWS_SignallingWhistle.ogg",
+  "query": "freight train cars"
+ },
+ "sfx/brake_wheel": null,
+ "sfx/steam_hiss": {
+  "title": "File:WWS PrussianpassengersteamlocomotiveP-8.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/WWS_PrussianpassengersteamlocomotiveP-8.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "lic": "CC BY 4.0",
+  "dur": 26.991746031746032,
+  "author": "Work With Sounds / Konrad Gutkowski",
+  "page": "https://commons.wikimedia.org/wiki/File:WWS_PrussianpassengersteamlocomotiveP-8.ogg",
+  "query": "steam hiss"
+ },
+ "sfx/fire_crackle": {
+  "title": "File:WWS Fireoftheforge.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/WWS_Fireoftheforge.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "lic": "CC BY 4.0",
+  "dur": 17.641360544217687,
+  "author": "Work With Sounds / La Fonderie",
+  "page": "https://commons.wikimedia.org/wiki/File:WWS_Fireoftheforge.ogg",
+  "query": "coal fire crackling"
+ },
+ "sfx/hammer_wood": {
+  "title": "File:Victoria wood bbc radio4 desert island discs 23 12 2007.flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Victoria_wood_bbc_radio4_desert_island_discs_23_12_2007.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "lic": "CC BY 3.0",
+  "dur": 29.87697916666667,
+  "author": "BBC",
+  "page": "https://commons.wikimedia.org/wiki/File:Victoria_wood_bbc_radio4_desert_island_discs_23_12_2007.flac",
+  "query": "hammer on wood"
+ },
+ "sfx/rope_rustle": null,
+ "sfx/wood_creak": {
+  "title": "File:Creaky wooden swivel chair.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Creaky_wooden_swivel_chair.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "lic": "Public domain",
+  "dur": 6.556734693877551,
+  "author": "chocoholic",
+  "page": "https://commons.wikimedia.org/wiki/File:Creaky_wooden_swivel_chair.ogg",
+  "query": "wood creak"
+ },
+ "sfx/face_slap": {
+  "title": "File:Envelope filter slap bass (MXR M82).ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Envelope_filter_slap_bass_%28MXR_M82%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "lic": "CC BY 3.0",
+  "dur": 10.0,
+  "author": "MooreMusicGuitars",
+  "page": "https://commons.wikimedia.org/wiki/File:Envelope_filter_slap_bass_(MXR_M82).ogg",
+  "query": "slap"
+ },
+ "sfx/train_bridge": null,
+ "music/bed": {
+  "title": "File:\"The Red Rose Rag\" by Percy Wenrich & Edward Madden (1911).oga",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/%22The_Red_Rose_Rag%22_by_Percy_Wenrich_%26_Edward_Madden_%281911%29.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "lic": "Public domain",
+  "dur": 110.701,
+  "author": "Percy Wenrich &amp; Edward Madden",
+  "page": "https://commons.wikimedia.org/wiki/File:%22The_Red_Rose_Rag%22_by_Percy_Wenrich_%26_Edward_Madden_(1911).oga",
+  "query": "ragtime piano instrumental"
+ }
+}
