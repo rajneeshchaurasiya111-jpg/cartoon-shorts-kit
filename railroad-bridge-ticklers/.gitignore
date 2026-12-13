@@ -1,0 +1,7 @@
+frames/
+_dl/
+assets/tex/
+out/
+cards/_kit/__pycache__/
+plan/__pycache__/
+__pycache__/

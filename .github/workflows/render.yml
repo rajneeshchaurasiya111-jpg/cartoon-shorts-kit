@@ -1,0 +1,134 @@
+name: render-bridge-ticklers
+# Edit railroad-bridge-ticklers/render_config.json ("smoke" | "preview" | "final") and push to start a run.
+on:
+  push:
+    branches: [railroad-bridge-ticklers]
+    paths:
+      - "railroad-bridge-ticklers/render_config.json"
+      - "railroad-bridge-ticklers/blender/**"
+      - "railroad-bridge-ticklers/plan/**"
+      - "railroad-bridge-ticklers/cards/png/**"
+      - "railroad-bridge-ticklers/tools/**"
+      - ".github/workflows/render.yml"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    working-directory: railroad-bridge-ticklers
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+      mode: ${{ steps.m.outputs.mode }}
+      pct: ${{ steps.m.outputs.pct }}
+      samples: ${{ steps.m.outputs.samples }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: |
+          python3 - <<'PY'
+          import json, os
+          c = json.load(open("render_config.json")); mode = c["mode"]; N = 1241
+          if mode == "smoke":
+              fr = [60, 150, 250, 450, 600, 760, 930, 1010, 1140, 1210]   # one per stage (+ rider shots)
+              shards = [{"id": i, "frames": "%d-%d" % (f, f)} for i, f in enumerate(fr)]
+              pct, samples = 50, 8
+          else:
+              k = c.get("shards", 14); step = -(-N // k)
+              shards = [{"id": i, "frames": "%d-%d" % (i * step + 1, min(N, (i + 1) * step))} for i in range(k)]
+              pct, samples = (35, c["samples_preview"]) if mode == "preview" else (100, c["samples_final"])
+          with open(os.environ["GITHUB_OUTPUT"], "a") as o:
+              o.write("matrix=" + json.dumps({"include": shards}) + "\n"); o.write("mode=%s\n" % mode)
+              o.write("pct=%d\nsamples=%d\n" % (pct, samples))
+          PY
+
+  render:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: System libs
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxrender1 libxkbcommon0 libsm6 libgl1 libxxf86vm1 libxfixes3 libegl1 libxext6 xz-utils ffmpeg
+      - name: Blender (newest 5.x / 4.5 available)
+        run: |
+          BASE=https://download.blender.org/release
+          for v in 5.3 5.2 5.1 5.0 4.5; do
+            f=$(curl -s $BASE/Blender$v/ | grep -o 'blender-[0-9.]*-linux-x64.tar.xz' | sort -uV | tail -1)
+            [ -n "$f" ] && break
+          done
+          echo "Using Blender $v : $f"
+          curl -sL -o /tmp/blender.tar.xz $BASE/Blender$v/$f
+          mkdir -p $HOME/blender && tar -xf /tmp/blender.tar.xz -C $HOME/blender --strip-components=1
+          $HOME/blender/blender --version | head -2
+      - name: Poly Haven textures (optional)
+        run: python3 tools/fetch_assets.py || true
+      - name: Render shard ${{ matrix.id }} (frames ${{ matrix.frames }})
+        run: |
+          mkdir -p frames logs
+          $HOME/blender/blender -b -noaudio --factory-startup -P blender/scene.py -- \
+            --frames ${{ matrix.frames }} --out frames --pct ${{ needs.plan.outputs.pct }} --samples ${{ needs.plan.outputs.samples }} \
+            2>&1 | tee logs/shard_${{ matrix.id }}.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shard-${{ matrix.id }}
+          path: |
+            railroad-bridge-ticklers/frames/*.png
+            railroad-bridge-ticklers/logs/*.log
+          if-no-files-found: warn
+          retention-days: 7
+
+  assemble:
+    needs: [plan, render]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: railroad-bridge-ticklers/_dl
+          pattern: shard-*
+      - name: Collect
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-pil imagemagick >/dev/null
+          mkdir -p frames logs out
+          find _dl -name '*.png' -exec cp {} frames/ \;
+          find _dl -name '*.log' -exec cp {} logs/ \;
+          ls frames | wc -l
+      - name: Sound (real recordings from Wikimedia Commons) + mix
+        run: |
+          python3 tools/fetch_sfx.py 2>&1 | tee logs/fetch_sfx.log || true
+          python3 tools/mix_audio.py 2>&1 | tee logs/mix.log || true
+      - name: Video or contact sheet
+        run: |
+          if [ "${{ needs.plan.outputs.mode }}" = "smoke" ]; then
+            montage frames/f*.png -tile 5x2 -geometry 360x640+4+4 out/smoke_contact_sheet.png || true
+          else
+            python3 tools/assemble.py frames 2>&1 | tee logs/assemble.log
+            python3 -I tools/motion_check.py frames --plot 2>&1 | tee logs/motion_check.log || true
+          fi
+      - name: Publish results to branch render-output (logs + frames/video, force-pushed single commit)
+        run: |
+          rm -rf /tmp/pub && mkdir -p /tmp/pub/${{ needs.plan.outputs.mode }}
+          cp -r logs out audio/final_mix.m4a audio/mix_report.txt sfx/CREDITS.md /tmp/pub/${{ needs.plan.outputs.mode }}/ 2>/dev/null || true
+          if [ "${{ needs.plan.outputs.mode }}" = "smoke" ]; then mkdir -p /tmp/pub/smoke/frames && cp frames/*.png /tmp/pub/smoke/frames/ 2>/dev/null || true; fi
+          cd /tmp/pub && git init -q && git checkout -q -b render-output && git add -A
+          git -c user.name=render-bot -c user.email=bot@users.noreply.github.com commit -qm "render ${{ needs.plan.outputs.mode }} ${{ github.sha }}"
+          git push -f https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git render-output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: result-${{ needs.plan.outputs.mode }}
+          path: |
+            railroad-bridge-ticklers/out
+            railroad-bridge-ticklers/logs
