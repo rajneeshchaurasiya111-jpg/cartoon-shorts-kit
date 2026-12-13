@@ -1,5 +1,5 @@
 {
-  "mode": "smoke",
+  "mode": "final",
   "_modes": "smoke = 8 single test frames at 50% size (checks the scene builds, one frame per stage) | preview = all 1241 frames at 35% size, 14 shards | final = all 1241 frames at 1080x1920, 14 shards",
   "samples_final": 20,
   "samples_preview": 6,

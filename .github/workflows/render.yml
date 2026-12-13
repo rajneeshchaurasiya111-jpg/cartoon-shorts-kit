@@ -61,15 +61,27 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxrender1 libxkbcommon0 libsm6 libgl1 libxxf86vm1 libxfixes3 libegl1 libxext6 xz-utils ffmpeg
       - name: Blender (newest 5.x / 4.5 available)
         run: |
-          BASE=https://download.blender.org/release
-          for v in 5.3 5.2 5.1 5.0 4.5; do
-            f=$(curl -s $BASE/Blender$v/ | grep -o 'blender-[0-9.]*-linux-x64.tar.xz' | sort -uV | tail -1)
-            [ -n "$f" ] && break
+          sleep $(( (${{ matrix.id }} % 7) * 3 ))
+          for attempt in 1 2 3 4 5; do
+            for BASE in https://download.blender.org/release https://mirrors.ocf.berkeley.edu/blender/release; do
+              f=""
+              for v in 5.3 5.2 5.1 5.0 4.5; do
+                f=$(curl -fsSL --retry 3 --retry-delay 3 "$BASE/Blender$v/" | grep -o 'blender-[0-9.]*-linux-x64.tar.xz' | sort -uV | tail -1 || true)
+                [ -n "$f" ] && break
+              done
+              if [ -n "$f" ]; then
+                echo "Attempt $attempt: Using Blender $v ($BASE) : $f"
+                rm -rf /tmp/blender.tar.xz $HOME/blender && mkdir -p $HOME/blender
+                if curl -fsSL --retry 4 --retry-delay 5 -o /tmp/blender.tar.xz "$BASE/Blender$v/$f" && tar -xf /tmp/blender.tar.xz -C $HOME/blender --strip-components=1; then
+                  $HOME/blender/blender --version | head -2
+                  exit 0
+                fi
+              fi
+            done
+            echo "Blender download failed (attempt $attempt), retrying in 15s..."
+            sleep 15
           done
-          echo "Using Blender $v : $f"
-          curl -sL -o /tmp/blender.tar.xz $BASE/Blender$v/$f
-          mkdir -p $HOME/blender && tar -xf /tmp/blender.tar.xz -C $HOME/blender --strip-components=1
-          $HOME/blender/blender --version | head -2
+          exit 1
       - name: Poly Haven textures (optional)
         run: python3 tools/fetch_assets.py || true
       - name: Render shard ${{ matrix.id }} (frames ${{ matrix.frames }})
