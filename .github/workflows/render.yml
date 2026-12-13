@@ -120,7 +120,7 @@ jobs:
       - name: Publish results to branch render-output (logs + frames/video, force-pushed single commit)
         run: |
           rm -rf /tmp/pub && mkdir -p /tmp/pub/${{ needs.plan.outputs.mode }}
-          cp -r logs out audio/final_mix.m4a audio/mix_report.txt sfx/CREDITS.md /tmp/pub/${{ needs.plan.outputs.mode }}/ 2>/dev/null || true
+          cp -r logs out audio/final_mix.m4a audio/mix_report.txt sfx music /tmp/pub/${{ needs.plan.outputs.mode }}/ 2>/dev/null || true
           if [ "${{ needs.plan.outputs.mode }}" = "smoke" ]; then mkdir -p /tmp/pub/smoke/frames && cp frames/*.png /tmp/pub/smoke/frames/ 2>/dev/null || true; fi
           cd /tmp/pub && git init -q && git checkout -q -b render-output && git add -A
           git -c user.name=render-bot -c user.email=bot@users.noreply.github.com commit -qm "render ${{ needs.plan.outputs.mode }} ${{ github.sha }}"

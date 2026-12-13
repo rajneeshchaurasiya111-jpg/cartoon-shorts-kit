@@ -1,7 +1,7 @@
 """Runs on the GitHub runner. Real recordings only (kit rule 20): Wikimedia Commons audio with a CC0 / Public-domain / CC-BY
 licence (CC-BY credited in sfx/CREDITS.md). Nothing is synthesised. A cue with no hit is simply left out and reported.
 Usage: python3 tools/fetch_sfx.py"""
-import json, os, re, subprocess, urllib.parse, urllib.request
+import json, os, re, subprocess, time, urllib.parse, urllib.request, urllib.error
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = "https://commons.wikimedia.org/w/api.php"
 OK_LIC = re.compile(r"^(cc0|pd|public domain|cc[- ]by[- ]\d|cc[- ]by$)", re.I)
@@ -22,9 +22,20 @@ SFX = {
 }
 MUSIC = ["ragtime piano instrumental", "old time banjo instrumental", "folk fiddle instrumental"]
 
+def fetch(url, timeout=120):
+    """polite + patient: Commons answers 429 when hit fast, so wait and retry"""
+    for attempt in range(7):
+        try:
+            time.sleep(2.5)
+            return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "cartoon-shorts-kit/1.0 (https://github.com/rajneeshchaurasiya111-jpg/cartoon-shorts-kit)"}), timeout=timeout).read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429: raise
+            time.sleep(15 * (attempt + 1))
+    raise RuntimeError("429 retries exhausted")
+
 def q(params):
     p = dict(params, format="json"); url = API + "?" + urllib.parse.urlencode(p)
-    return json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "cartoon-shorts-kit/1.0"}), timeout=60).read())
+    return json.loads(fetch(url, 60))
 
 def search(phrase, want_min=0.5, want_max=40):
     r = q(dict(action="query", generator="search", gsrsearch=phrase + " filetype:audio", gsrnamespace=6, gsrlimit=15,
@@ -42,11 +53,13 @@ def search(phrase, want_min=0.5, want_max=40):
     return sorted(out, key=lambda d: abs(d["dur"] - 6))
 
 def grab(name, phrases, outdir, dmax=40):
+    if os.path.exists(os.path.join(outdir, name + ".wav")) and os.path.getsize(os.path.join(outdir, name + ".wav")) > 2000:
+        print("have", name); return {"title": "(already in repo)", "lic": "see CREDITS.md", "page": "", "author": ""}
     for ph in phrases:
         try:
             for c in search(ph, 0.4, dmax):
                 raw = os.path.join(outdir, name + os.path.splitext(c["url"])[1])
-                open(raw, "wb").write(urllib.request.urlopen(urllib.request.Request(c["url"], headers={"User-Agent": "cartoon-shorts-kit/1.0"}), timeout=120).read())
+                open(raw, "wb").write(fetch(c["url"]))
                 wav = os.path.join(outdir, name + ".wav")
                 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-ar", "48000", "-ac", "2", wav], check=True)
                 os.remove(raw); c["query"] = ph; return c

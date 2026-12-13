@@ -450,7 +450,16 @@ for k in sorted(world.STAGES):
 # ------------------------------------------------------------------ world (sky) + camera + render settings
 w = bpy.data.worlds.new("W"); w.use_nodes = True; scene.world = w
 nt = w.node_tree; nt.nodes.clear()
-sky = nt.nodes.new("ShaderNodeTexSky"); sky.sky_type = "NISHITA"; sky.sun_elevation = math.radians(32)
+sky = nt.nodes.new("ShaderNodeTexSky")
+for _t in ("MULTIPLE_SCATTERING", "SINGLE_SCATTERING", "NISHITA", "HOSEK_WILKIE"):
+    try:
+        sky.sky_type = _t; break
+    except TypeError:
+        continue
+try:
+    sky.sun_elevation = math.radians(32)
+except Exception:
+    pass
 try:
     sky.sun_disc = False
 except Exception:
